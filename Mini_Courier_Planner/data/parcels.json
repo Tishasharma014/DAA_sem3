@@ -1,0 +1,43 @@
+
+{
+    "warehouse": "Warehouse",
+    "vehicle_capacity": 15,
+
+    "parcels": [
+        {
+            "id": "P1",
+            "deadline": "10:00",
+            "weight": 4,
+            "value": 70,
+            "destination": "A"
+        },
+        {
+            "id": "P2",
+            "deadline": "09:30",
+            "weight": 6,
+            "value": 90,
+            "destination": "B"
+        },
+        {
+            "id": "P3",
+            "deadline": "11:00",
+            "weight": 3,
+            "value": 50,
+            "destination": "C"
+        },
+        {
+            "id": "P4",
+            "deadline": "12:00",
+            "weight": 5,
+            "value": 60,
+            "destination": "D"
+        },
+        {
+            "id": "P5",
+            "deadline": "10:30",
+            "weight": 2,
+            "value": 35,
+            "destination": "A"
+        }
+    ]
+}
